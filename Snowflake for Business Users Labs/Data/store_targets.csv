@@ -1,0 +1,101 @@
+store_id,store_name,fiscal_quarter,sales_target
+1,Summit Denver,2026-Q1,88000
+1,Summit Denver,2026-Q2,108000
+1,Summit Denver,2026-Q3,118000
+1,Summit Denver,2026-Q4,103000
+2,Summit Boulder,2026-Q1,90000
+2,Summit Boulder,2026-Q2,111000
+2,Summit Boulder,2026-Q3,122000
+2,Summit Boulder,2026-Q4,106000
+3,Summit Seattle,2026-Q1,93000
+3,Summit Seattle,2026-Q2,114000
+3,Summit Seattle,2026-Q3,125000
+3,Summit Seattle,2026-Q4,109000
+4,Summit Portland,2026-Q1,95000
+4,Summit Portland,2026-Q2,118000
+4,Summit Portland,2026-Q3,129000
+4,Summit Portland,2026-Q4,112000
+5,Summit Salt Lake,2026-Q1,98000
+5,Summit Salt Lake,2026-Q2,121000
+5,Summit Salt Lake,2026-Q3,132000
+5,Summit Salt Lake,2026-Q4,115000
+6,Summit Boise,2026-Q1,100000
+6,Summit Boise,2026-Q2,124000
+6,Summit Boise,2026-Q3,136000
+6,Summit Boise,2026-Q4,118000
+7,Summit Reno,2026-Q1,103000
+7,Summit Reno,2026-Q2,127000
+7,Summit Reno,2026-Q3,139000
+7,Summit Reno,2026-Q4,121000
+8,Summit Phoenix,2026-Q1,105000
+8,Summit Phoenix,2026-Q2,130000
+8,Summit Phoenix,2026-Q3,143000
+8,Summit Phoenix,2026-Q4,124000
+9,Summit Chicago,2026-Q1,85000
+9,Summit Chicago,2026-Q2,105000
+9,Summit Chicago,2026-Q3,115000
+9,Summit Chicago,2026-Q4,100000
+10,Summit Minneapolis,2026-Q1,88000
+10,Summit Minneapolis,2026-Q2,108000
+10,Summit Minneapolis,2026-Q3,118000
+10,Summit Minneapolis,2026-Q4,103000
+11,Summit Madison,2026-Q1,90000
+11,Summit Madison,2026-Q2,111000
+11,Summit Madison,2026-Q3,122000
+11,Summit Madison,2026-Q4,106000
+12,Summit Kansas City,2026-Q1,93000
+12,Summit Kansas City,2026-Q2,114000
+12,Summit Kansas City,2026-Q3,125000
+12,Summit Kansas City,2026-Q4,109000
+13,Summit Austin,2026-Q1,95000
+13,Summit Austin,2026-Q2,118000
+13,Summit Austin,2026-Q3,129000
+13,Summit Austin,2026-Q4,112000
+14,Summit Dallas,2026-Q1,98000
+14,Summit Dallas,2026-Q2,121000
+14,Summit Dallas,2026-Q3,132000
+14,Summit Dallas,2026-Q4,115000
+15,Summit Columbus,2026-Q1,100000
+15,Summit Columbus,2026-Q2,124000
+15,Summit Columbus,2026-Q3,136000
+15,Summit Columbus,2026-Q4,118000
+16,Summit Detroit,2026-Q1,103000
+16,Summit Detroit,2026-Q2,127000
+16,Summit Detroit,2026-Q3,139000
+16,Summit Detroit,2026-Q4,121000
+17,Summit Boston,2026-Q1,105000
+17,Summit Boston,2026-Q2,130000
+17,Summit Boston,2026-Q3,143000
+17,Summit Boston,2026-Q4,124000
+18,Summit Burlington,2026-Q1,85000
+18,Summit Burlington,2026-Q2,105000
+18,Summit Burlington,2026-Q3,115000
+18,Summit Burlington,2026-Q4,100000
+19,Summit Portland ME,2026-Q1,88000
+19,Summit Portland ME,2026-Q2,108000
+19,Summit Portland ME,2026-Q3,118000
+19,Summit Portland ME,2026-Q4,103000
+20,Summit Albany,2026-Q1,90000
+20,Summit Albany,2026-Q2,111000
+20,Summit Albany,2026-Q3,122000
+20,Summit Albany,2026-Q4,106000
+21,Summit Asheville,2026-Q1,93000
+21,Summit Asheville,2026-Q2,114000
+21,Summit Asheville,2026-Q3,125000
+21,Summit Asheville,2026-Q4,109000
+22,Summit Atlanta,2026-Q1,95000
+22,Summit Atlanta,2026-Q2,118000
+22,Summit Atlanta,2026-Q3,129000
+22,Summit Atlanta,2026-Q4,112000
+23,Summit Charlotte,2026-Q1,98000
+23,Summit Charlotte,2026-Q2,121000
+23,Summit Charlotte,2026-Q3,132000
+23,Summit Charlotte,2026-Q4,115000
+24,Summit Richmond,2026-Q1,100000
+24,Summit Richmond,2026-Q2,124000
+24,Summit Richmond,2026-Q3,136000
+24,Summit Richmond,2026-Q4,118000
+25,Summit Online,2026-Q1,731000
+25,Summit Online,2026-Q2,903000
+25,Summit Online,2026-Q3,989000
+25,Summit Online,2026-Q4,860000
